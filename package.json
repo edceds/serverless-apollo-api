@@ -25,6 +25,6 @@
     "graphql-playground-middleware-lambda": "^1.7.15",
     "graphql-tag": "^2.10.3",
     "jsonwebtoken": "^8.5.1",
-    "mongoose": "^5.9.7"
+    "mongoose": "^6.13.10"
   }
 }
